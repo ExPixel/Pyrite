@@ -26,5 +26,5 @@ clap = { version = "4.4", default-features = false, features = ["std", "color", 
 spin_sleep = { version = "1.1.1", default-features = false }
 puffin = { version = "0.18", default-features = false, optional = true }
 puffin_egui = { version = "0.24", default-features = false, optional = true, features = ["serde"] }
-ahash = "0.8.6"
+ahash = "0.8.12"
 egui_extras = { version = "0.24.2", default-features = false }
