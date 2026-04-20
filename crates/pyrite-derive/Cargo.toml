@@ -8,7 +8,7 @@ proc-macro = true
 
 [dependencies]
 bitflags = "2.4.0"
-either = "1.9.0"
+either = "1.15.0"
 proc-macro2 = "1"
 quote = { version = "1", default-features = false }
 syn = { version = "2", default-features = false, features = [
